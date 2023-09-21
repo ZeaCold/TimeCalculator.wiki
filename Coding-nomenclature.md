@@ -7,7 +7,7 @@
 
 > A namespace is a way to organize related code elements and manage the scope of names used in code.  
 Naming Convention : ZC.AppName.Dir  
-Example: **************************************`**ZC.Fooder.Interfaces**`**************************************
+Example: **`ZC.Fooder.Interfaces`**
 > 
 
 ---
